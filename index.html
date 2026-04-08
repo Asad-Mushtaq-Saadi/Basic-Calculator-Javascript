@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="wrapper">
+        <div class="input ">
+            <input type="text" value="0">
+            <div class="equation"></div>
+        </div>
+        <div class="main-container">
+            <div class="left container">
+                <div class="row">
+                    <!-- btn class is given to each button except buttons which have spesific value and functions -->
+                    <span class="other-op  AC" value="">AC</span>
+                    <span class="other-op C" >C</span>
+                    <span class="other-op Ans" >Ans</span>
+                    <span class="arthmatic-op btn" value="">÷</span>
+                </div>
+                <div class="row">
+                    <span class="digits btn" value="7">7</span>
+                    <span class="digits btn" value="8">8</span>
+                    <span class="digits btn" value="9">9</span>
+                    <span class="arthmatic-op btn" value="x">x</span>
+                </div>
+                <div class="row">
+                    <span class="digits btn" value="4">4</span>
+                    <span class="digits btn" value="5">5</span>
+                    <span class="digits btn" value="6">6</span>
+                    <span class="arthmatic-op btn" value="-">-</span>
+                </div>
+                <div class="row">
+                    <span class="digits btn" value="1">1</span>
+                    <span class="digits btn" value="2">2</span>
+                    <span class="digits btn" value="3">3</span>
+                    <span class="arthmatic-op btn" value="+">+</span>
+                </div>
+                <div class="row">
+                    <span class="digits btn" value="0">0</span>
+                    <span class="digits btn" value=".">.</span>
+                    <span class="arthmatic-op equal " >=</span>
+                </div>
+                
+            </div>
+            
+        </div>
+    </section>
+    <div class="history">
+      <h3>History</h3>
+      <ul class="history-list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
